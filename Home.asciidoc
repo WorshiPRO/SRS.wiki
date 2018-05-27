@@ -1,6 +1,6 @@
-歡迎來到SRS Wiki！
-這是由WorshiPRO 發起的一個Project
-內容是一個基督教詩歌選歌系統
+歡迎來到SRS(Song Recommendation System)維基！
+這是由WorshiPRO 發起的一個專案(Project)
+內容是一個基督教詩歌的「選歌系統」
 
 目前功能大致為：
 [已實作]
